@@ -1,0 +1,20 @@
+# Данные
+data/
+!data/.gitkeep
+
+# Модели и веса
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# Окружение Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Настройки IDE и секреты
+.vscode/
+.env
